@@ -3,7 +3,6 @@
 ##  Overview
 This project is a **Java console-based Employee Management System** built using **JDBC (Java Database Connectivity)** to interact with a **MySQL database**.  
 It allows users to perform all CRUD operations — **Create**, **Read**, **Update**, and **Delete** — on employee records directly from the terminal.
-
 The project demonstrates real-world database handling using JDBC, **PreparedStatements**, and **exception handling** in Java.
 
 ---
